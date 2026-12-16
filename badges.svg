@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="116" viewBox="0 0 1000 116" role="img" aria-label="Stack: python, fastapi, langgraph, rag, chromadb, odoo 17, neo4j, postgresql, react, tensorflow lite, c++, mediapipe, whisper, ffmpeg, linux, git">
+<title>stack</title>
+<style>
+  text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;white-space:pre}
+</style>
+<rect width="1000" height="116" fill="#000000"/>
+<rect x="30" y="24" width="72" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="41" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="53" y="41.5" font-size="11.5" fill="#cfcfcf">python</text>
+<rect x="111" y="24" width="78" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="122" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="134" y="41.5" font-size="11.5" fill="#cfcfcf">fastapi</text>
+<rect x="198" y="24" width="92" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="209" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="221" y="41.5" font-size="11.5" fill="#cfcfcf">langgraph</text>
+<rect x="299" y="24" width="51" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="310" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="322" y="41.5" font-size="11.5" fill="#cfcfcf">rag</text>
+<rect x="359" y="24" width="85" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="370" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="382" y="41.5" font-size="11.5" fill="#cfcfcf">chromadb</text>
+<rect x="453" y="24" width="78" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="464" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="476" y="41.5" font-size="11.5" fill="#cfcfcf">odoo 17</text>
+<rect x="540" y="24" width="65" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="551" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="563" y="41.5" font-size="11.5" fill="#cfcfcf">neo4j</text>
+<rect x="614" y="24" width="99" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="625" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="637" y="41.5" font-size="11.5" fill="#cfcfcf">postgresql</text>
+<rect x="722" y="24" width="65" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="733" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="745" y="41.5" font-size="11.5" fill="#cfcfcf">react</text>
+<rect x="796" y="24" width="134" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="807" y="34.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="819" y="41.5" font-size="11.5" fill="#cfcfcf">tensorflow lite</text>
+<rect x="30" y="59" width="51" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="41" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="53" y="76.5" font-size="11.5" fill="#cfcfcf">c++</text>
+<rect x="90" y="59" width="92" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="101" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="113" y="76.5" font-size="11.5" fill="#cfcfcf">mediapipe</text>
+<rect x="191" y="59" width="78" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="202" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="214" y="76.5" font-size="11.5" fill="#cfcfcf">whisper</text>
+<rect x="278" y="59" width="72" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="289" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="301" y="76.5" font-size="11.5" fill="#cfcfcf">ffmpeg</text>
+<rect x="359" y="59" width="65" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="370" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="382" y="76.5" font-size="11.5" fill="#cfcfcf">linux</text>
+<rect x="433" y="59" width="51" height="26" rx="4" fill="#0e0e0e" stroke="#262626"/><rect x="444" y="69.5" width="5" height="5" rx="1" fill="#ff4d4d"/><text x="456" y="76.5" font-size="11.5" fill="#cfcfcf">git</text>
+</svg>
