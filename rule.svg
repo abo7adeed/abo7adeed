@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="14" viewBox="0 0 880 14" role="img" aria-label="">
+<style>
+  @media (prefers-reduced-motion: no-preference){
+    .s{animation:seq 2.6s ease-in-out infinite}
+  }
+  @keyframes seq{0%,55%,100%{opacity:.18}18%{opacity:1}}
+</style>
+<line x1="0" y1="7.0" x2="880" y2="7.0" stroke="#2A333B"/>
+<rect class="s" x="0" y="5.5" width="3" height="3" fill="#FF3B30" opacity=".18" style="animation-delay:0.00s"/>
+<rect class="s" x="9" y="5.5" width="3" height="3" fill="#FF3B30" opacity=".18" style="animation-delay:0.22s"/>
+<rect class="s" x="18" y="5.5" width="3" height="3" fill="#FF3B30" opacity=".18" style="animation-delay:0.44s"/>
+</svg>

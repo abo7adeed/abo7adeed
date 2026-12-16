@@ -1,12 +1,16 @@
 <img src="hero.svg" width="880" alt="Ahmed Abohadeed, AI engineer. LLM systems, retrieval and computer vision.">
 
-#### COMMITS
+#### <img src="mark.svg" width="10" height="10" alt=""> COMMITS
+
+<img src="rule.svg" width="880" alt="">
 
 Six public repositories, drawn as their real commit history.
 
 <img src="log.svg" width="880" alt="git log --graph of real commits across abo7adeed, arabic-subtitles, The-Relay, Omerta.ai, Driver-Monitoring-System and AI-ERP-Sales-Agent: short SHAs, commit messages and dates.">
 
-#### WORK
+#### <img src="mark.svg" width="10" height="10" alt=""> WORK
+
+<img src="rule.svg" width="880" alt="">
 
 **[AI-ERP-Sales-Agent](https://github.com/abo7adeed/AI-ERP-Sales-Agent)**
 
@@ -38,14 +42,20 @@ Arabic subtitle pipeline on CPU. Whisper transcription, splitting into readable 
 
 <sub>Shipped · Python · Whisper · FFmpeg</sub>
 
-#### STACK
+#### <img src="mark.svg" width="10" height="10" alt=""> STACK
+
+<img src="rule.svg" width="880" alt="">
 
 <img src="badges.svg" alt="Stack: python, fastapi, langgraph, rag, chromadb, odoo 17, neo4j, postgresql, react, tensorflow lite, c++, mediapipe, whisper, ffmpeg, linux, git">
 
-#### NOW
+#### <img src="mark.svg" width="10" height="10" alt=""> NOW
+
+<img src="rule.svg" width="880" alt="">
 
 Building agent systems that have to hold up outside a demo: retrieval that cites its source, pipelines that refuse instead of guessing, and vision models that run on small hardware.
 
-#### CONTACT
+#### <img src="mark.svg" width="10" height="10" alt=""> CONTACT
+
+<img src="rule.svg" width="880" alt="">
 
 [LinkedIn](https://linkedin.com/in/abo7adeed) · [ahmedabohadeed58@gmail.com](mailto:ahmedabohadeed58@gmail.com) · Egypt, open to remote

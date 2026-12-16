@@ -2,53 +2,90 @@
 <title>git log --graph</title>
 <style>
   text{font-family:ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace;white-space:pre}
+  @media (prefers-reduced-motion: no-preference){
+    .rw{animation:rin .5s ease-out both}
+    .dt{animation:pop .55s cubic-bezier(.2,.7,.3,1) both;
+        transform-box:fill-box;transform-origin:center}
+  }
+  @keyframes rin{from{opacity:0}to{opacity:1}}
+  @keyframes pop{0%{transform:scale(1)}38%{transform:scale(2.05)}100%{transform:scale(1)}}
 </style>
 <rect width="1000" height="514" fill="#0B0E11"/>
 <line x1="0" y1="0.5" x2="1000" y2="0.5" stroke="#1E252B"/>
 <line x1="0" y1="513.5" x2="1000" y2="513.5" stroke="#1E252B"/>
+<g class="rw" style="animation-delay:0.12s">
 <line x1="68" y1="55.5" x2="68" y2="83.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="68" cy="55.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="68" cy="55.5" r="3.4" fill="#FF3B30" style="animation-delay:0.30s"/>
+<text x="168" y="60" font-size="12" fill="#FF3B30">6f2e0dd</text><text x="232" y="60" font-size="12" fill="#8B949E">Render the portrait tile at 88x108</text><text x="856" y="60" font-size="10.5" fill="#6B7682" text-anchor="end">abo7adeed</text><text x="936" y="60" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.17s">
 <line x1="68" y1="55.5" x2="68" y2="111.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="68" cy="83.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="68" cy="83.5" r="3.4" fill="#FF3B30" style="animation-delay:0.35s"/>
+<text x="168" y="88" font-size="12" fill="#FF3B30">6e79374</text><text x="232" y="88" font-size="12" fill="#8B949E">Rebuild hero with the avatar portrait</text><text x="856" y="88" font-size="10.5" fill="#6B7682" text-anchor="end">abo7adeed</text><text x="936" y="88" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.23s">
 <line x1="68" y1="83.5" x2="68" y2="111.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="68" cy="111.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="68" cy="111.5" r="3.4" fill="#FF3B30" style="animation-delay:0.41s"/>
+<text x="168" y="116" font-size="12" fill="#FF3B30">c969fbe</text><text x="232" y="116" font-size="12" fill="#8B949E">Add profile README and hero</text><text x="856" y="116" font-size="10.5" fill="#6B7682" text-anchor="end">abo7adeed</text><text x="936" y="116" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.29s">
 <line x1="82" y1="139.5" x2="82" y2="167.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="82" cy="139.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="82" cy="139.5" r="3.4" fill="#FF3B30" style="animation-delay:0.47s"/>
+<text x="168" y="144" font-size="12" fill="#FF3B30">7809686</text><text x="232" y="144" font-size="12" fill="#8B949E">Replace the demo clip with a clean run: correct Arabic lines, new…</text><text x="856" y="144" font-size="10.5" fill="#6B7682" text-anchor="end">arabic-subtitles</text><text x="936" y="144" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.34s">
 <line x1="82" y1="139.5" x2="82" y2="195.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="82" cy="167.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="82" cy="167.5" r="3.4" fill="#FF3B30" style="animation-delay:0.52s"/>
+<text x="168" y="172" font-size="12" fill="#FF3B30">bbad301</text><text x="232" y="172" font-size="12" fill="#8B949E">Add demo image, MIT license, and a fuller README</text><text x="856" y="172" font-size="10.5" fill="#6B7682" text-anchor="end">arabic-subtitles</text><text x="936" y="172" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.40s">
 <line x1="82" y1="167.5" x2="82" y2="195.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="82" cy="195.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="82" cy="195.5" r="3.4" fill="#FF3B30" style="animation-delay:0.57s"/>
+<text x="168" y="200" font-size="12" fill="#FF3B30">46de063</text><text x="232" y="200" font-size="12" fill="#8B949E">Arabic subtitle pipeline: Whisper transcription, SRT generation,…</text><text x="856" y="200" font-size="10.5" fill="#6B7682" text-anchor="end">arabic-subtitles</text><text x="936" y="200" font-size="11" fill="#5F6A76" text-anchor="end">2026-12-16</text>
+</g>
+<g class="rw" style="animation-delay:0.45s">
 <line x1="96" y1="223.5" x2="96" y2="251.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="96" cy="223.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="96" cy="223.5" r="3.4" fill="#FF3B30" style="animation-delay:0.63s"/>
+<text x="168" y="228" font-size="12" fill="#FF3B30">71571a8</text><text x="232" y="228" font-size="12" fill="#8B949E">Add verified 2-page final engineering PDF report and update submi…</text><text x="856" y="228" font-size="10.5" fill="#6B7682" text-anchor="end">The-Relay</text><text x="936" y="228" font-size="11" fill="#5F6A76" text-anchor="end">2026-11-11</text>
+</g>
+<g class="rw" style="animation-delay:0.51s">
 <line x1="96" y1="223.5" x2="96" y2="279.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="96" cy="251.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="96" cy="251.5" r="3.4" fill="#FF3B30" style="animation-delay:0.69s"/>
+<text x="168" y="256" font-size="12" fill="#FF3B30">862318a</text><text x="232" y="256" font-size="12" fill="#8B949E">Add Revision 4 grading/CI, live Groq verification (qwen/qwen3.8-2…</text><text x="856" y="256" font-size="10.5" fill="#6B7682" text-anchor="end">The-Relay</text><text x="936" y="256" font-size="11" fill="#5F6A76" text-anchor="end">2026-11-11</text>
+</g>
+<g class="rw" style="animation-delay:0.56s">
 <line x1="96" y1="251.5" x2="96" y2="279.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="96" cy="279.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="96" cy="279.5" r="3.4" fill="#FF3B30" style="animation-delay:0.74s"/>
+<text x="168" y="284" font-size="12" fill="#FF3B30">cfb9e0f</text><text x="232" y="284" font-size="12" fill="#8B949E">Complete The Relay pipeline, gateway, stand-in benchmarks, and te…</text><text x="856" y="284" font-size="10.5" fill="#6B7682" text-anchor="end">The-Relay</text><text x="936" y="284" font-size="11" fill="#5F6A76" text-anchor="end">2026-11-11</text>
+</g>
+<g class="rw" style="animation-delay:0.61s">
 <line x1="110" y1="307.5" x2="110" y2="335.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="110" cy="307.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="110" cy="307.5" r="3.4" fill="#FF3B30" style="animation-delay:0.79s"/>
+<text x="168" y="312" font-size="12" fill="#FF3B30">c22f1af</text><text x="232" y="312" font-size="12" fill="#8B949E">feat(benchmark): implement reproducible local vs cloud llm benchm…</text><text x="856" y="312" font-size="10.5" fill="#6B7682" text-anchor="end">Omerta.ai</text><text x="936" y="312" font-size="11" fill="#5F6A76" text-anchor="end">2026-11-04</text>
+</g>
+<g class="rw" style="animation-delay:0.67s">
 <line x1="110" y1="307.5" x2="110" y2="363.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="110" cy="335.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="110" cy="335.5" r="3.4" fill="#FF3B30" style="animation-delay:0.85s"/>
+<text x="168" y="340" font-size="12" fill="#FF3B30">ae25c33</text><text x="232" y="340" font-size="12" fill="#8B949E">feat: implement real-time LLM-as-a-Judge evaluation layer with Gr…</text><text x="856" y="340" font-size="10.5" fill="#6B7682" text-anchor="end">Omerta.ai</text><text x="936" y="340" font-size="11" fill="#5F6A76" text-anchor="end">2026-10-31</text>
+</g>
+<g class="rw" style="animation-delay:0.72s">
 <line x1="110" y1="335.5" x2="110" y2="363.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="110" cy="363.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="110" cy="363.5" r="3.4" fill="#FF3B30" style="animation-delay:0.91s"/>
+<text x="168" y="368" font-size="12" fill="#FF3B30">64b309f</text><text x="232" y="368" font-size="12" fill="#8B949E">feat(observability,mcp): integrate Langfuse APM tracing and MCP s…</text><text x="856" y="368" font-size="10.5" fill="#6B7682" text-anchor="end">Omerta.ai</text><text x="936" y="368" font-size="11" fill="#5F6A76" text-anchor="end">2026-10-28</text>
+</g>
+<g class="rw" style="animation-delay:0.78s">
 <line x1="124" y1="391.5" x2="124" y2="391.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="124" cy="391.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="124" cy="391.5" r="3.4" fill="#FF3B30" style="animation-delay:0.96s"/>
+<text x="168" y="396" font-size="12" fill="#FF3B30">9466811</text><text x="232" y="396" font-size="12" fill="#8B949E">first commit</text><text x="856" y="396" font-size="10.5" fill="#6B7682" text-anchor="end">Driver-Monitoring-System</text><text x="936" y="396" font-size="11" fill="#5F6A76" text-anchor="end">2026-08-11</text>
+</g>
+<g class="rw" style="animation-delay:0.83s">
 <line x1="138" y1="419.5" x2="138" y2="447.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="138" cy="419.5" r="3.4" fill="#E9B44C"/>
+<circle class="dt" cx="138" cy="419.5" r="3.4" fill="#FF3B30" style="animation-delay:1.01s"/>
+<text x="168" y="424" font-size="12" fill="#FF3B30">b250028</text><text x="232" y="424" font-size="12" fill="#8B949E">Final version</text><text x="856" y="424" font-size="10.5" fill="#6B7682" text-anchor="end">AI-ERP-Sales-Agent</text><text x="936" y="424" font-size="11" fill="#5F6A76" text-anchor="end">2026-06-21</text>
+</g>
+<g class="rw" style="animation-delay:0.89s">
 <line x1="138" y1="419.5" x2="138" y2="447.5" stroke="#232B33" stroke-width="1.4"/>
-<circle cx="138" cy="447.5" r="3.4" fill="#E9B44C"/>
-<text x="168" y="60" font-size="12" fill="#E9B44C">6f2e0dd</text><text x="232" y="60" font-size="12" fill="#8B949E">Render the portrait tile at 88x108</text><text x="856" y="60" font-size="10.5" fill="#55606B" text-anchor="end">abo7adeed</text><text x="936" y="60" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="88" font-size="12" fill="#E9B44C">6e79374</text><text x="232" y="88" font-size="12" fill="#8B949E">Rebuild hero with the avatar portrait</text><text x="856" y="88" font-size="10.5" fill="#55606B" text-anchor="end">abo7adeed</text><text x="936" y="88" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="116" font-size="12" fill="#E9B44C">c969fbe</text><text x="232" y="116" font-size="12" fill="#8B949E">Add profile README and hero</text><text x="856" y="116" font-size="10.5" fill="#55606B" text-anchor="end">abo7adeed</text><text x="936" y="116" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="144" font-size="12" fill="#E9B44C">7809686</text><text x="232" y="144" font-size="12" fill="#8B949E">Replace the demo clip with a clean run: correct Arabic lines, new…</text><text x="856" y="144" font-size="10.5" fill="#55606B" text-anchor="end">arabic-subtitles</text><text x="936" y="144" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="172" font-size="12" fill="#E9B44C">bbad301</text><text x="232" y="172" font-size="12" fill="#8B949E">Add demo image, MIT license, and a fuller README</text><text x="856" y="172" font-size="10.5" fill="#55606B" text-anchor="end">arabic-subtitles</text><text x="936" y="172" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="200" font-size="12" fill="#E9B44C">46de063</text><text x="232" y="200" font-size="12" fill="#8B949E">Arabic subtitle pipeline: Whisper transcription, SRT generation,…</text><text x="856" y="200" font-size="10.5" fill="#55606B" text-anchor="end">arabic-subtitles</text><text x="936" y="200" font-size="11" fill="#454E58" text-anchor="end">2026-12-16</text>
-<text x="168" y="228" font-size="12" fill="#E9B44C">71571a8</text><text x="232" y="228" font-size="12" fill="#8B949E">Add verified 2-page final engineering PDF report and update submi…</text><text x="856" y="228" font-size="10.5" fill="#55606B" text-anchor="end">The-Relay</text><text x="936" y="228" font-size="11" fill="#454E58" text-anchor="end">2026-11-11</text>
-<text x="168" y="256" font-size="12" fill="#E9B44C">862318a</text><text x="232" y="256" font-size="12" fill="#8B949E">Add Revision 4 grading/CI, live Groq verification (qwen/qwen3.8-2…</text><text x="856" y="256" font-size="10.5" fill="#55606B" text-anchor="end">The-Relay</text><text x="936" y="256" font-size="11" fill="#454E58" text-anchor="end">2026-11-11</text>
-<text x="168" y="284" font-size="12" fill="#E9B44C">cfb9e0f</text><text x="232" y="284" font-size="12" fill="#8B949E">Complete The Relay pipeline, gateway, stand-in benchmarks, and te…</text><text x="856" y="284" font-size="10.5" fill="#55606B" text-anchor="end">The-Relay</text><text x="936" y="284" font-size="11" fill="#454E58" text-anchor="end">2026-11-11</text>
-<text x="168" y="312" font-size="12" fill="#E9B44C">c22f1af</text><text x="232" y="312" font-size="12" fill="#8B949E">feat(benchmark): implement reproducible local vs cloud llm benchm…</text><text x="856" y="312" font-size="10.5" fill="#55606B" text-anchor="end">Omerta.ai</text><text x="936" y="312" font-size="11" fill="#454E58" text-anchor="end">2026-11-04</text>
-<text x="168" y="340" font-size="12" fill="#E9B44C">ae25c33</text><text x="232" y="340" font-size="12" fill="#8B949E">feat: implement real-time LLM-as-a-Judge evaluation layer with Gr…</text><text x="856" y="340" font-size="10.5" fill="#55606B" text-anchor="end">Omerta.ai</text><text x="936" y="340" font-size="11" fill="#454E58" text-anchor="end">2026-10-31</text>
-<text x="168" y="368" font-size="12" fill="#E9B44C">64b309f</text><text x="232" y="368" font-size="12" fill="#8B949E">feat(observability,mcp): integrate Langfuse APM tracing and MCP s…</text><text x="856" y="368" font-size="10.5" fill="#55606B" text-anchor="end">Omerta.ai</text><text x="936" y="368" font-size="11" fill="#454E58" text-anchor="end">2026-10-28</text>
-<text x="168" y="396" font-size="12" fill="#E9B44C">9466811</text><text x="232" y="396" font-size="12" fill="#8B949E">first commit</text><text x="856" y="396" font-size="10.5" fill="#55606B" text-anchor="end">Driver-Monitoring-System</text><text x="936" y="396" font-size="11" fill="#454E58" text-anchor="end">2026-08-11</text>
-<text x="168" y="424" font-size="12" fill="#E9B44C">b250028</text><text x="232" y="424" font-size="12" fill="#8B949E">Final version</text><text x="856" y="424" font-size="10.5" fill="#55606B" text-anchor="end">AI-ERP-Sales-Agent</text><text x="936" y="424" font-size="11" fill="#454E58" text-anchor="end">2026-06-21</text>
-<text x="168" y="452" font-size="12" fill="#E9B44C">b3fc4cc</text><text x="232" y="452" font-size="12" fill="#8B949E">Initial commit: Mobile AI Assistant with Telegram bot and Odoo in…</text><text x="856" y="452" font-size="10.5" fill="#55606B" text-anchor="end">AI-ERP-Sales-Agent</text><text x="936" y="452" font-size="11" fill="#454E58" text-anchor="end">2026-06-17</text>
+<circle class="dt" cx="138" cy="447.5" r="3.4" fill="#FF3B30" style="animation-delay:1.07s"/>
+<text x="168" y="452" font-size="12" fill="#FF3B30">b3fc4cc</text><text x="232" y="452" font-size="12" fill="#8B949E">Initial commit: Mobile AI Assistant with Telegram bot and Odoo in…</text><text x="856" y="452" font-size="10.5" fill="#6B7682" text-anchor="end">AI-ERP-Sales-Agent</text><text x="936" y="452" font-size="11" fill="#5F6A76" text-anchor="end">2026-06-17</text>
+</g>
 </svg>
