@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="880" alt="Ahmed Abohadeed, AI engineer. LLM systems, retrieval and computer vision. B.Sc. Computers and Artificial Intelligence, Benha University, 2024.">
+<img src="hero.svg" width="880" alt="Ahmed Abohadeed, AI engineer. LLM systems, retrieval and computer vision. B.Sc. Computers and Artificial Intelligence, Benha University, 2024.">
 
 ### work
 
